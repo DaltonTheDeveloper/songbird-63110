@@ -1,0 +1,19 @@
+{
+  "name": "Songbird",
+  "tagline": "Your neighborhood favorite.",
+  "about": "Welcome to Songbird. We're proud to serve Saint Louis.",
+  "services": [],
+  "phone": "",
+  "address": "4476 Chouteau Avenue, Saint Louis, MO, 63110",
+  "city": "Saint Louis",
+  "state": "MO",
+  "zip": "63110",
+  "rating": null,
+  "review_count": 0,
+  "colors": {
+    "primary": "#bd4402",
+    "accent": "#3f5a69"
+  },
+  "recommended_domain": "songbirdsaintlouis.us",
+  "template": "bold"
+}
